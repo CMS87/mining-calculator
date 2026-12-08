@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T02:32:56.853Z",
+  "fetchedAt": "2026-12-08T06:48:01.921Z",
   "indexes": {
     "waha": {
       "key": "waha",
@@ -9,8 +9,8 @@
       "source": "NGI daily index via OilPriceAPI",
       "sourceUrl": "https://www.oilpriceapi.com/live/waha-natural-gas-price",
       "status": "ok",
-      "price": 1.76,
-      "asOf": "2026-12-04"
+      "price": 1.72,
+      "asOf": "2026-12-07"
     },
     "henryHub": {
       "key": "henryHub",
@@ -31,8 +31,8 @@
       "source": "NYMEX via OilPriceAPI",
       "sourceUrl": "https://www.oilpriceapi.com/live/natural-gas-futures",
       "status": "ok",
-      "price": 3.58,
-      "asOf": "2026-12-05"
+      "price": 3.52,
+      "asOf": "2026-12-08"
     }
   }
 }
