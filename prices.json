@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T10:39:12.899Z",
+  "fetchedAt": "2026-12-15T15:00:47.784Z",
   "indexes": {
     "waha": {
       "key": "waha",
@@ -9,8 +9,8 @@
       "source": "NGI daily index via OilPriceAPI",
       "sourceUrl": "https://www.oilpriceapi.com/live/waha-natural-gas-price",
       "status": "ok",
-      "price": 2.06,
-      "asOf": "2026-12-11"
+      "price": 2.39,
+      "asOf": "2026-12-14"
     },
     "henryHub": {
       "key": "henryHub",
@@ -19,9 +19,8 @@
       "unit": "USD/MMBtu",
       "source": "EIA daily spot via FRED",
       "sourceUrl": "https://fred.stlouisfed.org/series/DHHNGSP",
-      "status": "ok",
-      "price": 3.09,
-      "asOf": "2026-12-08"
+      "status": "unavailable",
+      "reason": "The operation was aborted due to timeout"
     },
     "nymexHH": {
       "key": "nymexHH",
@@ -31,8 +30,8 @@
       "source": "NYMEX via OilPriceAPI",
       "sourceUrl": "https://www.oilpriceapi.com/live/natural-gas-futures",
       "status": "ok",
-      "price": 4,
-      "asOf": "2026-12-11"
+      "price": 3.92,
+      "asOf": "2026-12-15"
     }
   }
 }
